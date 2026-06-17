@@ -1,0 +1,52 @@
+﻿<Window x:Class="FEC_MVVM.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FEC_MVVM"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+        
+    <!-- Container that adjust the controls vertically -->
+    <StackPanel Margin="20">
+        
+       <!-- Static text -->
+        <TextBlock Text="Ruta Actual:" />
+
+       <!-- This textblock obtains its value from CurrentPath in our VM-->
+        <TextBlock Text="{Binding CurrentPath}" FontWeight="Bold" Margin="0,0,0,10"/>
+
+
+        <StackPanel>
+       <!-- This both buttons are for the record -->
+            <Button Content="⬅" Command="{Binding GoBackCommand}" Margin="0,0,5,0"/>
+            <Button Content="➡" Command="{Binding GoForwardCommand}" Margin="0,0,5,0"/>
+            <!-- This button helps the user to go to the former folder -->
+        <Button Content="⬆" Command="{Binding GoUpCommand}" Margin="0,0,10,0"/>
+       <!-- TextBox conected with the same property "CurrentPath", and gets an "id" InputPath
+            UpdateSourceTrigger=PropertyChanged -> every letter that writes will update the property CurrentPath from our VM
+        -->
+        <TextBox x:Name="InputPath" Text="{Binding CurrentPath, UpdateSourceTrigger=PropertyChanged}" Margin="10,10,10,0"/>
+       <!-- The button uses the command and send the text from the textbox as parameter -->
+        <Button Content="Navegar" Command="{Binding NavigateCommand}" CommandParameter="{Binding ElementName=InputPath, Path=Text}"/>
+        </StackPanel>
+
+        <!-- List that show the files -->
+        <ListView ItemsSource="{Binding Items}" Height="300">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <EventSetter Event="MouseDoubleClick" Handler="ListViewItem_MouseDoubleClick"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Icon}" Margin="0,0,8,0"/>
+                        <TextBlock Text="{Binding Name}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>  
+        
+    </StackPanel>
+</Window>

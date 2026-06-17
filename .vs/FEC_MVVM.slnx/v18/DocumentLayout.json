@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\models\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\models\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|c:\\users\\aguaf\\source\\repos\\fec_mvvm\\fec_mvvm\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BACEF5-BFAA-AB2A-A1EF-34EFC5504789}|FEC_MVVM\\FEC_MVVM.csproj|solutionrelative:fec_mvvm\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\App.xaml",
+              "RelativeDocumentMoniker": "FEC_MVVM\\App.xaml",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\App.xaml",
+              "RelativeToolTip": "FEC_MVVM\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T19:03:36.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FEC_MVVM\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "FEC_MVVM\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T18:36:27.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FEC_MVVM\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "FEC_MVVM\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:00:08.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "FEC_MVVM\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "FEC_MVVM\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAQwHIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T04:41:21.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "FEC_MVVM\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "FEC_MVVM\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T04:41:35.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileSystemItem.cs",
+              "DocumentMoniker": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Models\\FileSystemItem.cs",
+              "RelativeDocumentMoniker": "FEC_MVVM\\Models\\FileSystemItem.cs",
+              "ToolTip": "C:\\Users\\aguaf\\source\\repos\\FEC_MVVM\\FEC_MVVM\\Models\\FileSystemItem.cs",
+              "RelativeToolTip": "FEC_MVVM\\Models\\FileSystemItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T04:41:04.599Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
